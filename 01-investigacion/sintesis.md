@@ -1,6 +1,6 @@
 # Síntesis (NotebookLM)
 
-**Pregunta de tu consigna:** la pregunta de tu módulo (figura en tu consigna de la carpeta `consignas/`).
+**Pregunta de tu consigna:¿Qué requisitos y condiciones rigen para exportar chipa congelada a Paraguay?**
 
 ## Qué tenés que hacer
 1. Pedile a NotebookLM que arme una **síntesis** orientada a esa pregunta, a partir de las fuentes de tu cuaderno.
